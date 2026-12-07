@@ -30,6 +30,35 @@ The project is built with Kotlin Multiplatform and Compose Multiplatform. Most a
 - Help dialog with gameplay instructions.
 - A remote question bank maintained by the game server, so content can be updated without rebuilding the clients.
 
+
+## Screenshots
+
+PIK LETTER runs on Android, Desktop, and Web, sharing the same Kotlin Multiplatform codebase.
+
+### Android
+
+<p align="center">
+  <img src="screenshots/android/SplashScreen.png" width="30%" alt="PIK LETTER Android Splash Screen" />
+  <img src="screenshots/android/HomeScreen.png" width="30%" alt="PIK LETTER Android Home Screen" />
+</p>
+
+### Desktop
+
+<p align="center">
+  <img src="screenshots/desktop/SplashScreen.png" width="45%" alt="PIK LETTER Desktop Splash Screen" />
+  <img src="screenshots/desktop/HomeScreen.png" width="45%" alt="PIK LETTER Desktop Home Screen" />
+</p>
+
+### Web
+
+<p align="center">
+  <img src="screenshots/web/SplashScreen.png" width="45%" alt="PIK LETTER Web Splash Screen" />
+  <img src="screenshots/web/HomeScreen.png" width="45%" alt="PIK LETTER Web Home Screen" />
+</p>
+
+**Try it live:** [Play PIK LETTER](https://codelab.pe/pixel-rush/)
+
+
 ## Platforms and project modules
 
 | Target | Gradle module / project | Implementation | Build environment |
