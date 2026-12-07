@@ -1,0 +1,36 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+
+# Local configuration and signing material
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# Generated packages and platform artifacts
+*.apk
+*.aab
+*.dmg
+*.msi
+*.exe
+*.deb
+*.xcarchive
