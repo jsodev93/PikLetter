@@ -56,10 +56,28 @@ PIK LETTER runs on Android, Desktop, and Web, sharing the same Kotlin Multiplatf
   <img src="screenshots/web/HomeScreen.png" width="45%" alt="PIK LETTER Web Home Screen" />
 </p>
 
+
 **Try it live:** [Play PIK LETTER](https://codelab.pe/pixel-rush/)
 
+## Demo Video
+
+<p align="center">
+  <strong>PIK LETTER - Full Gameplay Demonstration</strong>
+</p>
+
+<p align="center">
+  <video width="100%" controls preload="metadata">
+    <source src="https://codelab.pe/pikletter.mp4" type="video/mp4">
+    Your browser does not support HTML video.
+  </video>
+</p>
+
+<p align="center">
+  <a href="https://codelab.pe/pikletter.mp4">Watch video directly</a>
+</p>
 
 ## Platforms and project modules
+
 
 | Target | Gradle module / project | Implementation | Build environment |
 |---|---|---|---|
